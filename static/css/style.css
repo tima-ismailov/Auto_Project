@@ -1,0 +1,5 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#222}
+.car-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.car-card{background:#fff;padding:12px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,0.08);text-align:left}
+.car-card h3{margin:8px 0 4px}
+.pagination{margin-top:18px;text-align:center}

@@ -1,0 +1,18 @@
+{% extends 'cars/base.html' %}
+{% block content %}
+<h2>{{ car.brand }} {{ car.model }}</h2>
+{% if car.image %}
+  <img src="{{ car.image.url }}" style="max-width:100%;height:350px;object-fit:cover;border-radius:8px">
+{% endif %}
+<ul>
+  <li>Год: {{ car.year }}</li>
+  <li>Цена: {{ car.price }} $</li>
+  <li>Тип кузова: {{ car.body_type }}</li>
+  <li>Двигатель: {{ car.engine }}</li>
+  <li>Коробка: {{ car.transmission }}</li>
+  <li>Пробег: {{ car.mileage }} км</li>
+  <li>Цвет: {{ car.color }}</li>
+</ul>
+<p>{{ car.description }}</p>
+<p><a href="/">Назад к списку</a></p>
+{% endblock %}
